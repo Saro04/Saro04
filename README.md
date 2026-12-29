@@ -41,4 +41,4 @@ front-end.
 I'm looking for an entry-level SOC analyst role, remote or in Armenia.
 If you work in a SOC and remember your first month, I'd love to hear from you.
 [LinkedIn](https://www.linkedin.com/in/sarokassis)
-[TryHackMe](https://tryhackme.com/p/kassissaro11) 
+[TryHackMe](https://tryhackme.com/p/Dexter04) 
